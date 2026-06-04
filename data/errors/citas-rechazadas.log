@@ -1,0 +1,4 @@
+﻿
+[2026-06-03 20:51:29] | idCita: CITA-5002 | Error: valor: El valor debe ser mayor a 0 | Payload: payload inválido
+[2026-06-03 20:57:26] | idCita: DESCONOCIDO | Error: Required request body is missing: public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.String>> edu.udla.integracion.progreso2.controller.CitaController.crearCita(edu.udla.integracion.progreso2.model.CitaRequest) | Payload: error interno
+[2026-06-03 21:04:33] | idCita:  | Error: idCita: El idCita no puede estar vacío | Payload: payload inválido

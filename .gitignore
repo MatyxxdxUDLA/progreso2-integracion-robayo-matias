@@ -1,0 +1,4 @@
+target/
+app.log
+app-err.log
+*.class
